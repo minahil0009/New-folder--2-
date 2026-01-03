@@ -1,0 +1,21 @@
+{
+  "name": "warehouse-backend",
+  "version": "2.0.0",
+  "description": "Warehouse Operations Management Backend",
+  "license": "MIT",
+  "author": "Operations Team",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,161 @@
+.dashboard {
+  padding: 0;
+}
+
+.dashboard h1 {
+  margin-bottom: 30px;
+  color: #2d3748;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  padding: 25px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card.alert {
+  background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
+}
+
+.stat-icon {
+  font-size: 40px;
+  opacity: 0.9;
+}
+
+.stat-info h3 {
+  font-size: 36px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.stat-info p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.dashboard-section {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.section-header a {
+  color: #38a169;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.section-header a:hover {
+  color: #2f855a;
+}
+
+.empty-state {
+  text-align: center;
+  color: #718096;
+  padding: 40px 20px;
+  font-style: italic;
+}
+
+.product-image-small {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  background: #f0fff4;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #2f855a;
+  border-bottom: 2px solid #c6f6d5;
+  border-radius: 10px 10px 0 0;
+}
+
+tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #2d3748;
+}
+
+tbody tr:hover {
+  background: #f0fff4;
+}
+
+.stock-low {
+  color: #e53e3e;
+  font-weight: bold;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.badge-incoming {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-outgoing {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
